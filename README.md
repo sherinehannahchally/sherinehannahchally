@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there, I'm Sherine! 👋<br>I'm an aspiring data engineer currently pursuing my Master's in Data Science at UCLA. I spent about three years as a software developer at Morgan Stanley, where I worked on everything from modernizing legacy systems to building secure web applications.<br>I'm currently exploring Snowflake, Databricks and Airflow.<br>
+Hi there, I'm Sherine! 👋<br>I'm an aspiring data engineer currently pursuing my Master's in Data Science at UCLA. I worked as a software developer previously at Morgan Stanley, where I worked on everything from modernizing legacy systems to building secure web applications.<br>I'm currently exploring Snowflake, Databricks and Airflow.<br>
 
 
 ## 🌐 Socials:
